@@ -5,7 +5,7 @@ Pod::Spec.new do |s|
   s.homepage             = 'https://www.oititec.com.br/'
   s.author               = 'Fortface | Oititec'
   s.platform             = :ios, '13.0'
-  s.source               = { :git => 'https://github.com/oititec/ios-fortface-wrapper.git', :tag => s.version.to_s }
+  s.source               = { :git => 'https://github.com/oititec/ios-certiface-fortface.git', :tag => s.version.to_s }
   s.vendored_frameworks  = [
     'Fortface.xcframework',
     'Binaries/IDLiveFaceCamera.xcframework',
