@@ -6,23 +6,23 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		oFQtcaiFf7sn39DZJg0SYOc+2s8=
+		uj9rcz7Fxl6/GH1X59FBjWRJ9pM=
 		</data>
 		<key>CameraView.nib</key>
 		<data>
-		ce8Ro/unK3PuvTyfwttC1H568wE=
+		pmcCrV3Dlt4eX/i1vgCyBmMfMPc=
 		</data>
 		<key>DocCameraView.nib</key>
 		<data>
-		veuKN7PPiS3XwD0Ma0nU6qP3rYY=
+		V5yy5Cm7MtRsQ0m8gXo7awWbpDQ=
 		</data>
 		<key>DocConfirmView.nib</key>
 		<data>
-		hEWSqoHvISoJXkYVuDQKuHKxl4Y=
+		sJGCfZ0Z7kaJz/8jwN9akczoyK0=
 		</data>
 		<key>Headers/Fortface-Swift.h</key>
 		<data>
-		qSAawlw4lfV3YRGjEl9tjscIUEI=
+		zLoKS6P8hZpFRrqy0QxQs9XA+yA=
 		</data>
 		<key>Headers/Fortface.h</key>
 		<data>
@@ -30,43 +30,55 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		cPeYCf7It8ctQ9/Xpd1logdcdkU=
+		Gw62zz4qEWvHEcG3dGVbpKkyGG8=
 		</data>
 		<key>InstructionsView.nib</key>
 		<data>
-		PI+OT9HHIQh9dcR1UPpxrK69a/M=
+		xGIqDLwtdily5b0PvNpY8yedIqA=
+		</data>
+		<key>Inter-Bold.ttf</key>
+		<data>
+		lGHnwIMTfCq+bRmPeE+w00GlJ6E=
+		</data>
+		<key>Inter-Regular.ttf</key>
+		<data>
+		bjQw+QaktCtLY/2PM+SYpD2fjYQ=
+		</data>
+		<key>Inter-SemiBold.ttf</key>
+		<data>
+		tL2va91qR5tGxFKnu64T9csgeb8=
 		</data>
 		<key>LoadButtonView.nib</key>
 		<data>
-		woARQt2zSSFPGe4Cnqman8D1uxk=
+		T4q7+HxCfzLwVXuGhePPs82UAPs=
 		</data>
 		<key>Localizable.strings</key>
 		<data>
-		NYh5NQJTeO6L7vdat0wbSmPgiV8=
+		BJk8EqfuCYi7Ta4fyoRgFo3N7HM=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		n4h+kUBFcL15eGZJyTLOybw7PIM=
+		5BphuFROWV1wpknfVggvncNjNk4=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		65LSBoLISxbpEMvwpo82KLaXFRc=
+		5s2ZdJzWA5PvOMnt/MISmUj/AQQ=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		17gof4XgHRTdThWydFUUnTlgaFY=
+		cqYYYT3oDLsI2+pnsxxjupgQu+4=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		65LSBoLISxbpEMvwpo82KLaXFRc=
+		5s2ZdJzWA5PvOMnt/MISmUj/AQQ=
 		</data>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		HlLOk0OBoWsjdwkU0G1x5tgkbFo=
+		tCffAtAHwO1hjhu/2YrLmeK3WsE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
-		6bF83kiYjjdOUG7GiV70RYV8mA0=
+		0U3MdOW745u9G1MoEac6IRALs+s=
 		</data>
 		<key>Poppins-Regular.ttf</key>
 		<data>
@@ -78,7 +90,7 @@
 		</data>
 		<key>UploadConfirmView.nib</key>
 		<data>
-		b0K18X0INJOr2Os97fWosvfJVTg=
+		T1v1+f/0tfZsq+1G8y0KGImOQys=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -87,35 +99,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			d/N33Lz5ku9RKWZmkfA/5NVb2t661Lootgp4oF1o0E0=
+			XGZjOgvzycSRzKSIL/0aVzwjR3Gat5ZbNiQwlqUTghg=
 			</data>
 		</dict>
 		<key>CameraView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2arCOoLqBP2fOmnCzGWwFrbyKvTpLJb0ZnSdx3R/dsw=
+			Zxi8NN+k4W4fKavAKyGJlEZc7pGnP7WpNQ0cUYhJ5yQ=
 			</data>
 		</dict>
 		<key>DocCameraView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			IBQy5pHz1MnDMS70AeUOSPu1KIHyUkcZxaqFLUhbFQ4=
+			gAZAf+8e0uh2dCzkH2Ya9ZhMBL0t9OczgdiXOoPiy+U=
 			</data>
 		</dict>
 		<key>DocConfirmView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			3+C/wdVAPJl1bUKZSYcTAKdl7zFYP38VF7eUPvQT6jo=
+			EdY0QH8qsJ5NiHYD0GtljfAhlhC3mPKqDDSMvkIhajA=
 			</data>
 		</dict>
 		<key>Headers/Fortface-Swift.h</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			br4nNad105tnKXdk6AcYjuNy8ooQ10Ujv5izH57pftU=
+			abk1kpsDRhOJWbTmZ99XqTO9pSlX8v8Xp4ch1r40Zu4=
 			</data>
 		</dict>
 		<key>Headers/Fortface.h</key>
@@ -129,63 +141,84 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			UoV9Dw3luA174W6jA6zow9YcFuYB9cT5/lXIScE3rhw=
+			iIrTVrP7+m7SCaozg6E6tChNBCfLtsxba2MIasTZCto=
+			</data>
+		</dict>
+		<key>Inter-Bold.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			KIMWCZseCkekcW0VkJgAXu98AGaSHzTjIAOT29sBlH8=
+			</data>
+		</dict>
+		<key>Inter-Regular.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			QNaS/OGI5EceKzy6k3vpZ4ePYxrT67vc1YdofH6+DII=
+			</data>
+		</dict>
+		<key>Inter-SemiBold.ttf</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			eKhD+t6dRhKlVnMC+1lbVpdutfzr9P6lpZEtY4uvzeM=
 			</data>
 		</dict>
 		<key>LoadButtonView.nib</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			70ScflVdr7RbvZAq5kuLSGD6RYsWwwWvn9tCQ2/WHrU=
+			AmnooySBWxgKxG7qzt3RiO4tgtoDpstyUfIHswiiW0s=
 			</data>
 		</dict>
 		<key>Localizable.strings</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			WYamPyOYEj+C6autXOeiH83Vv5jx33KlX3/J2NWbgbY=
+			PTczuJR6meSIhkMTd75X7md1KcCbsnbwze8g6eTMzLM=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gDX2Gkiadnm+2KwAcJrquXsybmKDM6SCP0+OQR44HtY=
+			QKq0srKAm2HR2QOfyafKJB09iLTUFVO+b6vQxJwkeww=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2ddxpwn0sIVmbbtGK5NRlq4nKX9KLilPU+z+MGp82G8=
+			JMvTRFa8uPgoy8d33ENVtUnCWFn1tTjwySiVR8V4bSY=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			m4KxDHfW202ejBJhHWrZl8VEz/DQGmm0H8HsGyzWJ+I=
+			C6B7VJvgEc1gPIq6mDFm6LkLDcSnXZ6ply0dvWpQm2Q=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			2ddxpwn0sIVmbbtGK5NRlq4nKX9KLilPU+z+MGp82G8=
+			JMvTRFa8uPgoy8d33ENVtUnCWFn1tTjwySiVR8V4bSY=
 			</data>
 		</dict>
 		<key>Modules/Fortface.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PWxsWNObrf3DFMeX7UJM7GMX8inXq2wszlJQhXFisPA=
+			dVAMIyi/ubh+oF6eOnwpokYxkbVRhjaTicNAFnK5TkE=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			6b+9BaQ3oUR8P7fFskca8Shd6VY2LCNl/eIstE8Eo6w=
+			H+cbflMgdyB23u+YZAli36snpLFkBuz7Ti8UBiiUPmU=
 			</data>
 		</dict>
 		<key>Poppins-Regular.ttf</key>
@@ -206,7 +239,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			Kdm6YVPh16x++TAZ7Y4ZAeyLTFeS0tRFGmk7LrcGT7o=
+			QOmKyRgyruoSZzyx/Bpw5xr2pMVQaQM1PEFkCyyXx+s=
 			</data>
 		</dict>
 	</dict>
