@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name                 = 'CFFortfaceSDK'
-  s.version              = '1.9.0'
+  s.version              = '1.13.0'
   s.summary              = 'Framework Fortface'
   s.homepage             = 'https://www.oititec.com.br/'
   s.author               = 'Fortface | Oititec'
